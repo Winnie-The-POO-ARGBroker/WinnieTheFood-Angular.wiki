@@ -1,5 +1,5 @@
 <h1 align='center' >Proyecto Final ABP - FullStack I </h1>
-<h2 align='center' >📈 Ceremonias Scrum</h2>
+<h2 align='center' >Definición Done ✅</h2>
 
 Una funcionalidad y/o corrección se considera lista cuando cumple con los siguientes criterios:
 
