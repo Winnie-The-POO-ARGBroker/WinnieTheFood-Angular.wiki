@@ -2,13 +2,13 @@
 <h2 align='center' >🔀 Sistema Branching</h2>
 
 
-## 𖣂 Ramas existentes
+### 𖣂 Ramas existentes
 
 * `main`: rama estable con el código listo para producción.
 * `dev`: rama de integración donde se fusionan los cambios aprobados.
 * `nombre-del-integrante`: ramas individuales para el desarrollo de cada integrante.
 
-## 🔄️ Flujo de trabajo
+### 🔄️ Flujo de trabajo
 
 Cada integrante desarrolla en su propia rama.
 
@@ -19,7 +19,7 @@ Cada integrante desarrolla en su propia rama.
 * Se hace merge a main.
 * Se recomienda actualizar la rama personal con los últimos cambios de dev de forma regular para evitar conflictos.
 
-## ⚠️ Reglas
+### ⚠️ Reglas
 
 * No se debe hacer push directo ni a main ni a dev.
 * Siempre trabajar sobre las ramas personales.
